@@ -25,7 +25,7 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `uploader_id` references `users`
+* `:uploader_id` references `users`
 * index `:uploader_id`
 
 ## `likes/dislikes`
@@ -39,8 +39,8 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `user_id` references `users`
-* `video_id` references `videos`
+* `:user_id` references `users`
+* `:video_id` references `videos`
 * index `[:user_id, :video_id], unique: true`
 
 ## `comments`
@@ -54,5 +54,5 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `user_id` references `users`
-* `video_id` references `videos`
+* `:user_id` references `users`
+* `:video_id` references `videos`
