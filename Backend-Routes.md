@@ -1,0 +1,30 @@
+## HTML
+
+* `GET /` `StaticPagesController#root`
+
+## API Endpoints
+
+### users
+`GET /api/users` - return nonsensitive data on all users
+`POST /api/users` - create a new user
+
+### session
+`POST /api/session` - log in user
+`DELETE /api/session` - log out user
+
+### videos
+`GET /api/videos` - return data on all videos
+`GET /api/videos/:id` - return all data on a single video
+`POST /api/videos` - create a video
+`PATCH /api/videos/:id` - update a video
+`DELETE /api/videos/:id` - delete a video
+
+### likes / dislikes
+`POST /api/videos/:video_id/likes` - like or dislike a video
+`DELETE /api/chirps/:chirp_id/likes` - remove like or dislike on a video
+
+### comments
+`GET /api/videos/:video_id/comments` - view comments for a video
+`POST /api/videos/:video_id/comments` - create a comment for a video (if logged in)
+`PATCH /api/videos/:video_id/comments/:comment_id` - edit logged in user's comment for a video
+`DELETE /api/videos/:video_id/comments/:comment_id` - delete logged in user's comment for a video
