@@ -26,6 +26,7 @@
         id: 3,
         title: "day in the life of mochi",
         description: "very fluffy and cute cat",
+        view_count: 15000,
         url: "https://aws.amazon.com/websites/reinvent2014-videos/",
         uploader_id: 1
       },
@@ -33,6 +34,7 @@
         id: 10,
         title: "My favorite food",
         description: "beef only please",
+        view_count: 100000,
         url: "https://aws.amazon.com/websites/reinvent2014-videos/",
         uploader_id: 2
       },
@@ -40,11 +42,12 @@
         id: 11,
         title: "how awesome are golden retrievers",
         description: "most friendly dog ever",
+        view_count: 700000,
         url: "https://aws.amazon.com/websites/reinvent2014-videos/",
         uploader_id: 5
       }
     },
-    videoLikes: {
+    likes: {
       1: {
         id: 1,
         user_id: 2,
@@ -69,12 +72,16 @@
         id: 1,
         user_id: 1,
         video_id: 10,
+        parent_comment_id: null,
+        reply_ids: [5,7,9],
         body: "too cute!"
       },
       2: {
         id: 2,
         user_id: 2,
         video_id: 11,
+        parent_comment_id: null,
+        reply_ids: [3,4],
         body: "this is a bad video!"
       },
     }
