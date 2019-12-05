@@ -20,8 +20,8 @@
 * `DELETE /api/videos/:id` - delete a video
 
 ### likes / dislikes
-* `POST /api/videos/:video_id/likes` - like or dislike a video
-* `DELETE /api/chirps/:chirp_id/likes` - remove like or dislike on a video
+* `POST /api/videos/:video_id/likes` - logged in user like or dislike a video
+* `DELETE /api/chirps/:chirp_id/likes` - remove logged in user's like or dislike on a video
 
 ### comments
 * `GET /api/videos/:video_id/comments` - view comments for a video
