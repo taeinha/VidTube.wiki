@@ -53,7 +53,7 @@
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
 |`video_id`|integer|not null, indexed, foreign key|
-|`parent_comment_id`|integer|not null|
+|`parent_comment_id`|integer|not null, indexed, foreign key|
 |`reply_ids`|integer[]|not null|
 |`body`|text|not null|
 |`created_at`|datetime|not null|
@@ -61,3 +61,7 @@
 
 * `:user_id` references `users`
 * `:video_id` references `videos`
+* `:parent_comment_id` references `comments`
+* index `:user_id`
+* index `:video_id`
+* index `:parent_comment_id`
