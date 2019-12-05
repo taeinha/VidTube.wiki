@@ -28,6 +28,7 @@
 |`updated_at`|datetime|not null|
 
 * `:uploader_id` references `users`
+* index `:title`
 * index `:uploader_id`
 
 ## `likes`
@@ -52,6 +53,8 @@
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
 |`video_id`|integer|not null, indexed, foreign key|
+|`parent_comment_id`|integer|not null|
+|`reply_ids`|integer[]|not null|
 |`body`|text|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
