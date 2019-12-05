@@ -1,7 +1,7 @@
 Welcome to the VidTube wiki!
 
 # VidTube Design Documents
-VidTube Live
+[VidTube Live](#), hosted on Heroku
 
 * [MVP List](https://github.com/taeinha/VidTube/wiki/MVP-List)
 * [Schema](https://github.com/taeinha/VidTube/wiki/Schema)
