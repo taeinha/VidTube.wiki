@@ -29,7 +29,7 @@
 * `:uploader_id` references `users`
 * index `:uploader_id`
 
-## `likes/dislikes`
+## `likes`
 
 |Column Name|Date Type|Details|
 |-----------|---------|-------|
