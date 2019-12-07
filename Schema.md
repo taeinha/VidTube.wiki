@@ -37,14 +37,15 @@
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
-|`video_id`|integer|not null, indexed, foreign key|
-|`like_type`|string|not null|
+|`likable_id`|integer|not null, indexed, foreign key|
+|`likable_type`|string|not null|
+|`is_like`|boolean|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 * `:user_id` references `users`
-* `:video_id` references `videos`
-* index `[:user_id, :video_id], unique: true`
+* `:likable_id` references `videos` or `comments` based on `:likable_type`
+* index `[:user_id, :likable_id, :likable_type], unique: true`
 
 ## `comments`
 
@@ -54,7 +55,6 @@
 |`user_id`|integer|not null, indexed, foreign key|
 |`video_id`|integer|not null, indexed, foreign key|
 |`parent_comment_id`|integer|not null, indexed, foreign key|
-|`reply_ids`|integer[]|not null|
 |`body`|text|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
