@@ -6,19 +6,19 @@
         id: 1,
         username: "taeinha",
         email: "taeinha@gmail.com",
-        uploaded_videos: [3,5,7]
+        uploaded_videos: [3,10,11]
       },
       2: {
         id: 2,
         username: "mochi",
         email: "mochi@gmail.com",
-        uploaded_videos: [10,14,16]
+        uploaded_videos: [5,14,16]
       },
       5: {
         id: 5,
         username: "truman",
         email: "truman@gmail.com",
-        uploaded_videos: [6, 8, 11, 12, 13, 15]
+        uploaded_videos: [6, 8, 9, 12, 13, 15]
       }
     },
     videos: {
@@ -28,43 +28,35 @@
         description: "very fluffy and cute cat",
         view_count: 15000,
         url: "https://aws.amazon.com/websites/reinvent2014-videos/",
-        uploader_id: 1
+        uploader_id: 1,
+        like_counts: {
+          likes: 700,
+          dislikes: 15
+        }
       },
       10: {
         id: 10,
-        title: "My favorite food",
-        description: "beef only please",
+        title: "Mochi's favorite food",
+        description: "beef",
         view_count: 100000,
         url: "https://aws.amazon.com/websites/reinvent2014-videos/",
-        uploader_id: 2
+        uploader_id: 1,
+        like_counts: {
+          likes: 400,
+          dislikes: 50
+        }
       },
       11: {
         id: 11,
         title: "how awesome are golden retrievers",
         description: "most friendly dog ever",
-        view_count: 700000,
+        view_count: 70000,
         url: "https://aws.amazon.com/websites/reinvent2014-videos/",
-        uploader_id: 5
-      }
-    },
-    likes: {
-      1: {
-        id: 1,
-        user_id: 2,
-        video_id: 3,
-        like_type: "like"
-      },
-      2: {
-        id: 2,
-        user_id: 2,
-        video_id: 11,
-        like_type: "dislike"
-      },
-      3: {
-        id: 3,
-        user_id: 5,
-        video_id: 10,
-        like_type: "like"
+        uploader_id: 1,
+        like_counts: {
+          likes: 3000,
+          dislikes: 300
+        }
       }
     },
     comments: {
@@ -73,16 +65,22 @@
         user_id: 1,
         video_id: 10,
         parent_comment_id: null,
-        reply_ids: [5,7,9],
-        body: "too cute!"
+        body: "too cute!",
+        like_counts: {
+          likes: 200,
+          dislikes: 10
+        }
       },
       2: {
         id: 2,
         user_id: 2,
         video_id: 11,
         parent_comment_id: null,
-        reply_ids: [3,4],
-        body: "this is a bad video!"
+        body: "this is a bad video!",
+        like_counts: {
+          likes: 10,
+          dislikes: 1
+        }
       },
     }
   },
