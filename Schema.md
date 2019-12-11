@@ -22,7 +22,6 @@
 |`title`|string|not null, indexed|
 |`description`|text|not null|
 |`view_count`|integer|not null|
-|`url(TBD?)`|string|not null|
 |`uploader_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
