@@ -17,12 +17,12 @@ Routes defined in Main Component:
   * `VideoIndex`
     * `VideoIndexItem`
 * `/users/:user_id`
-  * `ChannelComponent`
+  * `ChannelComponent` (TBD)
   * `VideoIndex`
     * `VideoIndexItem`
 * `/videos/:video_id`
   * `VideoShow`
-    * `CommentIndex` (TBD)
+    * `CommentIndex`
 * `/videos/:video_id/edit`
   * `VideoForm`
 * `/videos/new`
