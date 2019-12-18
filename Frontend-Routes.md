@@ -28,5 +28,5 @@ Routes defined in Main Component:
 * `/videos/new`
   * `VideoForm`
 * `/results`
-  * `VideoIndex`
-    * `VideoIndexItem`
+  * `SearchIndex`
+    * `SearchIndexItem`
