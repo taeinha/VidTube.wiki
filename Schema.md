@@ -1,6 +1,6 @@
 ## `users`
 
-|Column Name|Date Type|Details|
+|Column Name|Data Type|Details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`username`|string|not null, indexed, unique|
@@ -16,7 +16,7 @@
 
 ## `videos`
 
-|Column Name|Date Type|Details|
+|Column Name|Data Type|Details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`title`|string|not null, indexed|
@@ -32,7 +32,7 @@
 
 ## `likes`
 
-|Column Name|Date Type|Details|
+|Column Name|Data Type|Details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
@@ -48,7 +48,7 @@
 
 ## `comments`
 
-|Column Name|Date Type|Details|
+|Column Name|Data Type|Details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
